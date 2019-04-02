@@ -1,27 +1,28 @@
-1. [安全工具](https://github.com/skai-zhang/DevKit/wiki/安全工具)
-    * [字符串转16进制](https://github.com/skai-zhang/DevKit/wiki/安全工具#字符串转16进制)
-    * [16进制转字符串](https://github.com/skai-zhang/DevKit/wiki/安全工具#16进制转字符串)
-    * [MD 摘要](#md-摘要)
-    * [SHA 摘要](#sha-摘要)
-    * [Unicode 编码](#unicode-编码)
-    * [Unicode 解码](#unicode-解码)
-    * [URLCode 编码](#urlcode-编码)
-    * [URLCode 解码](#urlcode-解码)
-    * [Base32 编码](#base32-编码)
-    * [Base32 解码](#base32-解码)
-    * [Base64 编码](#base64-编码)
-    * [Base64 解码](#base64-解码)
-    * [对称密钥生成器](#对称密钥生成器)
-    * [对称算法加密](#对称算法加密)
-    * [对称算法解密](#对称算法解密)
-2. [日志构建工具](#日志构建工具)
-3. [SQL参数构建工具](#sql参数构建工具)
-3. [响应构建工具](#响应构建工具)
-    * [简易成功响应](#简易成功响应)
-    * [简易失败响应](#简易失败响应)
-    * [含消息的成功响应](#含消息的成功响应)
-    * [含消息的失败响应](#含消息的失败响应)
-    * [含数据的成功响应](#含数据的成功响应)
-    * [含数据的失败响应](#含数据的失败响应)
-    * [含消息和数据的成功响应](#含消息和数据的成功响应)
-    * [含消息和数据的失败响应](#含消息和数据的失败响应)
+# Stacks Dev Kit v2
+
+项目包名: cc.stacks.devkit
+
+历史包名: cc.stacks.developer
+
+## 使用方法
+
+本项目已同步Maven中央仓库, 在pom文件中加入下方代码即可
+
+``` xml
+<dependency>
+  <groupId>cc.stacks</groupId>
+  <artifactId>devkit</artifactId>
+  <version>1.0.0-RELEASE</version>
+</dependency>
+```
+
+若加入后无法下载, 请先确认是否使用的是Maven中央仓库, 若非, 请额外加入下方代码
+
+``` xml
+<repositories>
+    <repository>
+        <id>stacks-dev-kit</id>
+        <url>https://raw.github.com/skai-zhang/DevKit/mvn-repo</url>
+    </repository>
+</repositories>
+```
