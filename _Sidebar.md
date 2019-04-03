@@ -29,3 +29,5 @@
     * [含消息和数据的成功响应](#含消息和数据的成功响应)
     * [含消息和数据的失败响应](#含消息和数据的失败响应)
 5. [身份令牌工具](https://github.com/skai-zhang/DevKit/wiki/身份令牌工具)
+    * [签发身份令牌](https://github.com/skai-zhang/DevKit/wiki/身份令牌工具#签发身份令牌)
+    * [验证身份令牌](https://github.com/skai-zhang/DevKit/wiki/身份令牌工具#验证身份令牌)
