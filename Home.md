@@ -12,7 +12,7 @@
 <dependency>
   <groupId>cc.stacks</groupId>
   <artifactId>devkit</artifactId>
-  <version>1.0.0-RELEASE</version>
+  <version>1.0.3-RELEASE</version>
 </dependency>
 ```
 
