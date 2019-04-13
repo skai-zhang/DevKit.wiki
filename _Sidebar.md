@@ -3,4 +3,4 @@
 3. [响应构建工具](https://github.com/skai-zhang/DevKit/wiki/响应构建工具)
 4. [身份令牌工具](https://github.com/skai-zhang/DevKit/wiki/身份令牌工具)
 5. [日期构建工具](https://github.com/skai-zhang/DevKit/wiki/日期构建工具)
-6. [SQL参数构建工具](#sql参数构建工具)
+6. [SQL参数构建工具](https://github.com/skai-zhang/DevKit/wiki/SQL参数构建工具)
