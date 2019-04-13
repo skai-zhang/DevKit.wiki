@@ -1,5 +1,5 @@
 1. [安全工具](https://github.com/skai-zhang/DevKit/wiki/安全工具)
-2. [日志构建工具](#日志构建工具)
+2. [日志构建工具](#https://github.com/skai-zhang/DevKit/wiki/日志构建工具)
 3. [SQL参数构建工具](#sql参数构建工具)
 4. [响应构建工具](#响应构建工具)
 5. [身份令牌工具](https://github.com/skai-zhang/DevKit/wiki/身份令牌工具)
